@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "me.aleksilassila.litematica.excavator.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "plugin": "me.aleksilassila.litematica.excavator.mixin.ExcavatorMixinPlugin",
+  "client": [
+    "MixinPrinterConfigs",
+    "MixinPrinterOnGameTick"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

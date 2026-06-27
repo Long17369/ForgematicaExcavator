@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "me.aleksilassila.litematica.excavator.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "MixinConfigsMixin",
+    "MixinInputHandlerMixin",
+    "MixinGuiConfigsMixin",
+    "MixinClientPlayerEntity",
+    "SchematicVerifierAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

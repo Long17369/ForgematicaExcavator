@@ -1,0 +1,30 @@
+{
+  "litematica-excavator.config.generic": "Excavator",
+
+  "config.name.printingMode": "Printing/Excavating Mode",
+  "config.comment.printingMode": "Autobuild / print loaded selection.\nBe aware that some servers and anticheat plugins do not allow printing.",
+
+  "config.name.printingInterval": "Printing/Excavating Interval",
+  "config.comment.printingInterval": "Printing interval. Lower values mean faster printing speed.\nIf the printer creates \"ghost blocks\" or blocks are facing the wrong way, raise this value.",
+
+  "config.name.printingRange": "Printing/Excavating Range",
+  "config.comment.printingRange": "Printing block place range\nLower values are recommended for servers.",
+
+  "config.name.excavateCondition": "Excavate Condition",
+  "config.comment.excavateCondition": "Controls when the excavator should break a block.\nBLOCK_TYPE_ONLY: Only break if the block type is completely different (e.g. stone vs dirt).\nCHECK_PROPERTIES: Also break if any of the configured properties mismatch.",
+
+  "config.name.excavateProperties": "Excavate Properties",
+  "config.comment.excavateProperties": "List of block state property names to check when EXCAVATE_CONDITION is CHECK_PROPERTIES.\nCommon properties: facing, axis, rotation, half, waterlogged, open, powered, lit, shape, type, mode, part, attached, extended, inverted, etc.\nLeave empty to check ALL properties.",
+
+  "config.name.excavateDebug": "Excavate Debug",
+  "config.comment.excavateDebug": "Enables Debug logging for excavation.",
+
+  "config.name.operationMode": "Operation Mode",
+  "config.comment.operationMode": "Operation mode when both Printer and Excavator are installed.\nEXCAVATE_ONLY: Only excavate incorrect blocks.\nPRINT_ONLY: Only print missing blocks.\nBOTH: Both excavate and print.",
+
+  "config.name.print": "Print/Excavate",
+  "config.comment.print": "Prints/Excavates while pressed",
+
+  "config.name.togglePrintingMode": "Toggle Printing/Excavating Mode",
+  "config.comment.togglePrintingMode": "Allows quickly toggling on/off Printing/Excavating mode"
+}

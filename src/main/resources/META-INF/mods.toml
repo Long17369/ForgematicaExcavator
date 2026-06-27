@@ -1,0 +1,49 @@
+modLoader = "javafml"
+loaderVersion = "[46,)"
+license = "AGPLv3"
+
+[[mods]]
+modId = "forgematica_excavator"
+version = "${version}"
+displayName = "Forgematica Excavator"
+displayURL="https://github.com/ThinkingStudios/ForgematicaExcavator"
+authors="TexTrue, ThinkingStudio"
+description = '''
+Automatically breaks incorrectly placed blocks in Litematica schematics.
+Designed to work alongside ForgematicaPrinter for full build automation.
+'''
+
+[[dependencies.forgematica_excavator]]
+modId = "forge"
+mandatory = true
+versionRange = "[46,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.forgematica_excavator]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.forgematica_excavator]]
+modId = "mafglib"
+mandatory = true
+versionRange = "[*,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.forgematica_excavator]]
+modId = "forgematica"
+mandatory = true
+versionRange = "[*,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.forgematica_excavator]]
+modId = "forgematica_printer"
+mandatory = false
+versionRange = "[*,)"
+ordering = "AFTER"
+side = "BOTH"

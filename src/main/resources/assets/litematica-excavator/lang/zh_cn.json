@@ -1,0 +1,30 @@
+{
+  "litematica-excavator.config.generic": "挖掘机",
+
+  "config.name.printingMode": "打印/挖掘模式",
+  "config.comment.printingMode": "自动建造/打印已加载的原理图。\n请注意，部分服务器和反作弊插件不允许自动打印。",
+
+  "config.name.printingInterval": "打印/挖掘间隔",
+  "config.comment.printingInterval": "打印/挖掘间隔。数值越低速度越快。\n如果打印机产生\"幽灵方块\"或方块朝向错误，请提高此值。",
+
+  "config.name.printingRange": "打印/挖掘范围",
+  "config.comment.printingRange": "打印/挖掘的方块放置范围\n在服务器上建议使用较低的值。",
+
+  "config.name.excavateCondition": "挖掘条件",
+  "config.comment.excavateCondition": "控制挖掘机何时破坏方块。\nBLOCK_TYPE_ONLY: 仅当方块类型完全不同时才破坏（如石头 vs 泥土）。\nCHECK_PROPERTIES: 同时检查配置的属性列表是否匹配。",
+
+  "config.name.excavateProperties": "挖掘属性列表",
+  "config.comment.excavateProperties": "当 EXCAVATE_CONDITION 为 CHECK_PROPERTIES 时要检查的方块状态属性名列表。\n常见属性: facing, axis, rotation, half, waterlogged, open, powered, lit, shape, type, mode, part, attached, extended, inverted 等。\n留空则检查所有属性。",
+
+  "config.name.excavateDebug": "挖掘调试",
+  "config.comment.excavateDebug": "启用挖掘的调试日志。",
+
+  "config.name.operationMode": "操作模式",
+  "config.comment.operationMode": "当打印机和挖掘机同时安装时的操作模式。\nEXCAVATE_ONLY: 仅挖掘错误的方块。\nPRINT_ONLY: 仅打印缺失的方块。\nBOTH: 同时挖掘和打印。",
+
+  "config.name.print": "打印/挖掘",
+  "config.comment.print": "按住时打印/挖掘",
+
+  "config.name.togglePrintingMode": "切换打印/挖掘模式",
+  "config.comment.togglePrintingMode": "快速开关打印/挖掘模式"
+}
